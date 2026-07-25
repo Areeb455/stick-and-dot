@@ -35,9 +35,10 @@ export default function Navigation() {
           </div>
         </Link>
         
-        <div className="hidden md:flex items-center space-x-2">
+        <div className="hidden lg:flex items-center space-x-1 xl:space-x-2">
           {[
             { href: '/', label: 'Home' },
+            { href: '/marketing-automation-services', label: 'Marketing Automation Services' },
             { href: '/laser-scanner', label: 'Laser Scanner' },
             { href: '/privacy', label: 'Privacy' },
             { href: '/terms', label: 'Terms' },
@@ -46,7 +47,7 @@ export default function Navigation() {
             <Link 
               key={index}
               href={item.href} 
-              className="px-6 py-2.5 text-sm font-semibold hover:bg-black/5 rounded-full transition-all duration-300 relative group"
+              className="px-2.5 xl:px-4 py-2.5 text-xs xl:text-sm font-semibold hover:bg-black/5 rounded-full transition-all duration-300 relative group whitespace-nowrap"
             >
               <span className="relative z-10">{item.label}</span>
               <span className="absolute bottom-1 left-1/2 transform -translate-x-1/2 w-0 h-0.5 bg-black transition-all duration-300 group-hover:w-8"></span>
@@ -55,7 +56,7 @@ export default function Navigation() {
 
         {/* Mobile menu button */}
         <button 
-          className="md:hidden p-2"
+          className="lg:hidden p-2"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
         >
           <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -70,10 +71,11 @@ export default function Navigation() {
 
       {/* Mobile menu */}
       {mobileMenuOpen && (
-        <div className="md:hidden glass-dark mt-4 mx-6 rounded-2xl shadow-2xl overflow-hidden animate-fade-in-up">
+        <div className="lg:hidden glass-dark mt-4 mx-6 rounded-2xl shadow-2xl overflow-hidden animate-fade-in-up">
           <div className="flex flex-col p-6 space-y-4">
             {[
               { href: '/', label: 'Home' },
+              { href: '/marketing-automation-services', label: 'Marketing Automation Services' },
               { href: '/laser-scanner', label: 'Laser Scanner' },
               { href: '/privacy', label: 'Privacy' },
               { href: '/terms', label: 'Terms' },
