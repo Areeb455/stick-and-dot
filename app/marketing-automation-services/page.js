@@ -20,7 +20,7 @@ export default function MarketingAutomation() {
           <div className="w-96 max-w-full h-0.5 bg-gradient-to-r from-transparent via-black/40 to-transparent mx-auto mb-10"></div>
           
           <div className="glass-dark p-8 md:p-10 rounded-2xl max-w-4xl mx-auto hover-lift">
-            <p className="text-lg md:text-xl leading-relaxed text-gray-700 text-justify">
+            <p className="text-lg md:text-xl leading-relaxed text-gray-700">
               Handling leads manually introduces various systemic roadblocks and hinders your scalability. 
               Stick &amp; Dot delivers an integrated marketing automation suite for inbound lead capture, 
               prospect data extraction and cold outreach sequencing. Your team's time goes entirely to 
@@ -44,7 +44,7 @@ export default function MarketingAutomation() {
                   These processes introduce massive opportunity costs to high-value selling time, degrade your inbound response velocity, and severely restrict your pipeline throughput.
                 </p>
                 <p className="border-l-4 border-black/20 pl-4 py-2 italic bg-black/5 rounded-r-lg text-black">
-                  The result: Down-funnel conversion rates drop due to compounding lead latency data degradation. Programmatic outreach remains unscaled, and pipeline throughput hits a hard ceiling behind high-friction manual tasks. The root cause is a system architecture constraint rather than a human bandwidth limitation.
+                  The result: Down-funnel conversion rates drop due to compounding lead latency and data degradation. Programmatic outreach remains unscaled, and pipeline throughput hits a hard ceiling behind high-friction manual tasks. The root cause is a system architecture constraint rather than a human bandwidth limitation.
                 </p>
               </div>
             </div>
@@ -58,7 +58,7 @@ export default function MarketingAutomation() {
               The Stick &amp; Dot Marketing Automation Suite
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              Stick &amp; Dot's marketing automation suite eliminates friction from the two biggest bottlenecks in outbound sales lead response and prospect outreach, allowing your team to focus exclusively on down-funnel conversion activities.
+              Stick &amp; Dot's marketing automation suite eliminates friction from the two biggest bottlenecks in outbound sales; lead response and prospect outreach, allowing your team to focus exclusively on down-funnel conversion activities.
             </p>
           </div>
 
